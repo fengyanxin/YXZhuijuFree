@@ -99,7 +99,7 @@
       <td nowrap><a href="https://www.appmovie.art" target="_blank" rel="noopener noreferrer">APP影院</a></td>
       <td nowrap>国内外热播剧，纯净无广告</td>
       <td align="center" nowrap>🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟</td>
-      <td align="center" nowrap><!-- availability:appmovie -->🟡&#8288;访问&#8288;受限<!-- /availability:appmovie --></td>
+      <td align="center" nowrap><!-- availability:appmovie -->🟢&#8288;可&#8288;访问<!-- /availability:appmovie --></td>
       <td align="center" nowrap><!-- availability-date:appmovie -->2026&#8209;12&#8209;16<!-- /availability-date:appmovie --></td>
     </tr>
     <tr>
@@ -515,7 +515,7 @@
       <td nowrap><a href="https://www.饭太硬.cc" target="_blank" rel="noopener noreferrer">饭太硬</a></td>
       <td><code>http:<wbr>/<wbr>/<wbr>www.<wbr>饭太硬.<wbr>net/<wbr>tv</code></td>
       <td align="center" nowrap>🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟</td>
-      <td align="center" nowrap><!-- availability:fan-tai-ying -->🔴&#8288;无法&#8288;访问<!-- /availability:fan-tai-ying --></td>
+      <td align="center" nowrap><!-- availability:fan-tai-ying -->🟢&#8288;可&#8288;访问<!-- /availability:fan-tai-ying --></td>
       <td align="center" nowrap><!-- availability-date:fan-tai-ying -->2026&#8209;12&#8209;16<!-- /availability-date:fan-tai-ying --></td>
     </tr>
     <tr>
